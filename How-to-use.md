@@ -365,7 +365,7 @@ jcrying --available-hash-algorithm
 jcrying packmgr --info https://example.com/demo.jcp
 ```
 
-扩展包构建和 `buildpack` 说明请参阅 [API 文档](example-extension/api.html)。
+扩展包构建和 `buildpack` 说明请参阅 [关于 API 的 Wiki](https://github.com/USER114514CN/JCrying/wiki/How-to-development)。
 
 ### 流式处理失败
 
