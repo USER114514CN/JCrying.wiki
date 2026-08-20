@@ -17,7 +17,7 @@ jcrying [全局选项] <命令> [命令选项]
 如果使用 JAR 文件运行：
 
 ```powershell
-java -jar encryptor-beta-0.4.jar [全局选项] <命令> [命令选项]
+java -jar jcrying-beta-0.4.jar [全局选项] <命令> [命令选项]
 ```
 
 查看帮助：
