@@ -272,7 +272,7 @@ jcrying hash --hash-algorithm sha-256 \
   --write-file digest.bin
 ```
 
-哈希扩展包安装后也可以通过算法名称调用。扩展包构建和 `buildpack` 说明请参阅 [API 文档](example-extension/api.html)。
+哈希扩展包安装后也可以通过算法名称调用。扩展包构建和 `buildpack` 说明请参阅 [关于 API 的 Wiki](https://github.com/USER114514CN/JCrying/wiki/How-to-development)。
 
 ## 扩展包管理
 
