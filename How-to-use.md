@@ -4,7 +4,7 @@ JCrying 是一个支持编码、解码、加密、解密、哈希和扩展包管
 
 本文档面向普通使用者，不介绍扩展开发流程。
 
-- [API 与扩展包 Wiki](https://github.com/USER114514CN/JCrying/wiki/How-to-development)
+- [开发文档](https://github.com/USER114514CN/JCrying/wiki/How-to-development)
 
 ## 快速开始
 
