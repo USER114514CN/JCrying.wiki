@@ -2,7 +2,7 @@
 
 本文档说明 Encryptor 扩展 API 的类层次、构造函数、数据方法、流式方法和辅助方法。
 
-用户侧命令参数请查看 [WIKI.md](WIKI.md)，扩展清单、构建脚本和 `buildpack` 说明请查看 [API HTML 文档](example-extension/api.html)。
+用户侧命令参数请查看 [How-to-use](https://github.com/USER114514CN/JCrying/wiki/How-to-use)。
 
 ## 目录
 
