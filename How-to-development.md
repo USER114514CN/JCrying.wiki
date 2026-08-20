@@ -1,6 +1,6 @@
-# Encryptor 扩展 API Wiki
+# JCrying 扩展 API Wiki
 
-本文档说明 Encryptor 扩展 API 的类层次、构造函数、数据方法、流式方法和辅助方法。
+本文档说明 JCrying 扩展 API 的类层次、构造函数、数据方法、流式方法和辅助方法。
 
 用户侧命令参数请查看 [How-to-use](https://github.com/USER114514CN/JCrying/wiki/How-to-use)。
 
